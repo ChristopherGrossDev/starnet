@@ -225,3 +225,9 @@ dev/.scratch-workspace-usl-proof/
 dev/.scratch-workspace.recovery-owner.json.generations/
 # local gate/sweep logs and scratch output moved out of the repo root. Never committed.
 /logs/
+
+# Tradovate connector: local credentials, generated ids, and the order audit log
+connectors/tradovate/.env
+connectors/tradovate/.connector-token
+connectors/tradovate/.device-id
+connectors/tradovate/orders.jsonl
